@@ -18,6 +18,6 @@ In this repository, you will find:
 Feel free to explore and reach out if you have any questions or suggestions!
 
 ### Contact
-- **Email:** [username@example.com](mailto:username@example.com)
+- **Email:** [thomas.joshy2024@vitstudent.ac.in](mailtothomas.joshy2024@vitstudent.ac.in)
 
 Thank you for visiting my repository!
